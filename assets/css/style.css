@@ -1483,19 +1483,3 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .reveal { opacity: 1; transform: none; }
 }
 
-/* ---------- print ---------- */
-@page { size: A4 landscape; margin: 10mm; }
-
-@media print {
-  html, body { background: #fff !important; }
-  .topbar, .site-head, .mobile-menu, .callbar, .modal { display: none !important; }
-  .hero::before, .store-sec::after { display: none !important; }
-  .hero { background: #f7f4ec !important; padding-top: 18px; }
-  .section { padding: 22px 0; }
-  .quick-strip { background: transparent !important; }
-  .store-sec, .site-foot { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-  .product, .kitchen-card, .cert, .bot, .faq, .order-aside { break-inside: avoid; }
-  .sec-head { margin-bottom: 18px; }
-  .reveal { opacity: 1 !important; transform: none !important; }
-  a { text-decoration: none; }
-}
