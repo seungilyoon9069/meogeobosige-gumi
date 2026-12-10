@@ -85,7 +85,7 @@
       yieldImgAlt: "꽉 찬 대게 다리 살 단면",
       yieldCards: [
         ["assets/img/yield-shell.jpg?v=13", "집게발 통살 & 고소한 게딱지 내장"],
-        ["assets/img/tank.jpg?v=13", "매장 수조에서 직접 확인하고 선별"]
+        ["assets/img/tank.jpg?v=19", "위생 선별 · 입고 작업 공정"]
       ],
       recs: [
         ["2인", "1~1.5kg"],
