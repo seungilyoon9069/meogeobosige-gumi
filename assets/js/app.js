@@ -433,19 +433,23 @@
       dots.forEach((d, i) => d.classList.toggle("is-active", i === idx));
     }
 
-    function startAuto() {
-      if (timer) clearInterval(timer);
-      timer = setInterval(() => goSlide(idx + 1), 3800);
+    function scheduleNext() {
+      if (timer) clearTimeout(timer);
+      const delay = idx === 0 ? 7500 : 3800;
+      timer = setTimeout(() => {
+        goSlide(idx + 1);
+        scheduleNext();
+      }, delay);
     }
 
     dots.forEach((d, i) => {
       d.addEventListener("click", () => {
         goSlide(i);
-        startAuto();
+        scheduleNext();
       });
     });
 
-    if (slides.length > 1) startAuto();
+    if (slides.length > 1) scheduleNext();
   }
 
   /* ---------- dispatch countdown pill ---------- */
