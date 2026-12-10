@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://seungilyoon9069.github.io/meogeobosige-gumi/sitemap.xml

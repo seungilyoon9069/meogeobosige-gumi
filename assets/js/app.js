@@ -316,7 +316,7 @@
     lastFocus = document.activeElement;
     modalTitle.textContent = `${d.name} 상세`;
     modalBody.innerHTML = detailHTML(id);
-    modalFoot.innerHTML = `${PHONE_LINKS}<p class="foot-note">가격은 매일 시세에 따라 달라집니다. 전화·문자로 오늘 시세를 확인해 주세요.</p>`;
+    modalFoot.innerHTML = `${PHONE_LINKS}<p class="foot-note">가격은 매일 시세에 따라 달라집니다.</p>`;
     modal.hidden = false;
     document.body.style.overflow = "hidden";
     modalBody.scrollTop = 0;
