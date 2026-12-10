@@ -1172,7 +1172,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 /* ---------- detail content ---------- */
 .dt { font-size: 14.5px; color: var(--ink-2); line-height: 1.75; }
 .dt-hero { position: relative; }
-.dt-hero img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: 50% 45%; }
+.dt-hero img { width: 100%; aspect-ratio: 16 / 10; max-height: 400px; object-fit: cover; object-position: 50% 45%; }
 .dt-hero figcaption {
   position: absolute; left: 20px; bottom: 16px;
   padding: 5px 10px;
