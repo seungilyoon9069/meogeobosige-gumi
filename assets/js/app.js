@@ -447,4 +447,39 @@
 
     if (slides.length > 1) startAuto();
   }
+
+  /* ---------- dispatch countdown pill ---------- */
+  function updateDispatchTimer() {
+    const now = new Date();
+    const cutoff = 14;
+    const target = new Date(now);
+    const day = now.getDay();
+    if (day === 0 || day === 6 || now.getHours() >= cutoff) {
+      target.setDate(now.getDate() + (day === 5 ? 3 : day === 6 ? 2 : 1));
+    }
+    target.setHours(cutoff, 0, 0, 0);
+    const diff = Math.max(0, target - now);
+    const h = String(Math.floor(diff / 3600000)).padStart(2, "0");
+    const m = String(Math.floor((diff % 3600000) / 60000)).padStart(2, "0");
+    const s = String(Math.floor((diff % 60000) / 1000)).padStart(2, "0");
+    const textEl = document.getElementById("dispatchText");
+    if (textEl) {
+      const isMobile = window.innerWidth <= 880;
+      const isNextDay = day === 0 || day === 6 || now.getHours() >= cutoff;
+      if (isMobile) {
+        textEl.innerHTML = `${isNextDay ? "다음" : "오늘"} ${cutoff}시 출고 · <strong id="dispatchTimer">${h}:${m}:${s}</strong>`;
+      } else {
+        textEl.innerHTML = isNextDay
+          ? `다음 출고 마감(평일 ${cutoff}시) · <strong id="dispatchTimer">${h}:${m}:${s}</strong>`
+          : `평일 ${cutoff}시 전 오늘 출고 · <strong id="dispatchTimer">${h}:${m}:${s}</strong>`;
+      }
+    }
+  }
+  const dispatchClose = document.getElementById("dispatchClose");
+  const dispatchFloat = document.getElementById("dispatchFloat");
+  if (dispatchClose && dispatchFloat) {
+    dispatchClose.addEventListener("click", () => { dispatchFloat.hidden = true; });
+  }
+  setInterval(updateDispatchTimer, 1000);
+  updateDispatchTimer();
 })();
