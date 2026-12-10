@@ -346,7 +346,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .hero-fig-frame picture { display: block; }
 .hero-fig-frame img {
   width: 100%;
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 4 / 3;
   object-fit: cover;
   object-position: center;
 }
