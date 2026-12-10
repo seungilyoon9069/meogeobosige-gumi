@@ -1375,7 +1375,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .hero-grid { grid-template-columns: 1fr; gap: 36px; padding-bottom: 44px; }
   .hero-copy { max-width: none; }
   .hero-fig { order: -1; }
-  .hero-fig-frame img { aspect-ratio: 4 / 4.2; }
+  .hero-fig-frame img { aspect-ratio: 4 / 3; max-height: 520px; object-position: 50% 72%; }
   .hero-sub { font-size: 15.5px; }
 
   .quick-strip { grid-template-columns: 1fr 1fr; }
