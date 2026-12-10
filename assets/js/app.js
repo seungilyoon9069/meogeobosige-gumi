@@ -67,7 +67,7 @@
   const DETAILS = {
     snow: {
       name: "러시아 박달대게",
-      hero: "assets/img/crab-snow.jpg",
+      hero: "assets/img/crab-snow.jpg?v=13",
       heroAlt: "러시아 박달대게 두 마리",
       caption: "러시아 박달대게 · 매장 선별",
       kicker: "RUSSIAN SNOW CRAB · 러시아 박달대게",
@@ -81,11 +81,11 @@
       ],
       yieldText:
         "껍데기만 무거운 게는 보내지 않습니다. 매장 수조에서 배딱지와 다리 탄력을 확인하고, 다리 살이 80% 이상 꽉 찬 개체만 골라 손질합니다.",
-      yieldImg: "assets/img/leg-meat.jpg",
+      yieldImg: "assets/img/leg-meat.jpg?v=13",
       yieldImgAlt: "꽉 찬 대게 다리 살 단면",
       yieldCards: [
-        ["assets/img/yield-shell.jpg", "집게발 통살 & 고소한 게딱지 내장"],
-        ["assets/img/tank.jpg", "매장 수조에서 직접 확인하고 선별"]
+        ["assets/img/yield-shell.jpg?v=13", "집게발 통살 & 고소한 게딱지 내장"],
+        ["assets/img/tank.jpg?v=13", "매장 수조에서 직접 확인하고 선별"]
       ],
       recs: [
         ["2인", "1~1.5kg"],
@@ -102,7 +102,7 @@
     },
     red: {
       name: "동해안 홍게",
-      hero: "assets/img/crab-red.jpg",
+      hero: "assets/img/crab-red.jpg?v=13",
       heroAlt: "동해안 홍게",
       caption: "동해안 홍게 · 당일 선별",
       kicker: "EAST SEA RED CRAB · 동해안 홍게",
@@ -116,11 +116,11 @@
       ],
       yieldText:
         "홍게는 크기보다 살의 충실도가 중요합니다. 다리에 탄력이 있고 게딱지가 단단한 개체만 골라, 껍데기만 무거운 게는 보내지 않습니다.",
-      yieldImg: "assets/img/live-crab.jpg",
+      yieldImg: "assets/img/live-crab.jpg?v=13",
       yieldImgAlt: "생물 홍게",
       yieldCards: [
-        ["assets/img/yield-leg.jpg", "달큰한 육즙이 살아 있는 다리 살"],
-        ["assets/img/yield-shell.jpg", "진한 게딱지 내장은 볶음밥으로"]
+        ["assets/img/yield-leg.jpg?v=13", "달큰한 육즙이 살아 있는 다리 살"],
+        ["assets/img/yield-shell.jpg?v=13", "진한 게딱지 내장은 볶음밥으로"]
       ],
       recs: [
         ["2~3인", "2kg"],
@@ -137,7 +137,7 @@
     },
     king: {
       name: "레드킹크랩",
-      hero: "assets/img/crab-king.jpg",
+      hero: "assets/img/crab-king.jpg?v=13",
       heroAlt: "레드킹크랩 찜",
       caption: "레드킹크랩 · 특대 선별",
       kicker: "RED KING CRAB · 레드킹크랩",
@@ -151,11 +151,11 @@
       ],
       yieldText:
         "킹크랩은 크기만 보면 실망할 수 있습니다. 다리 굵기와 껍데기 안쪽 살의 충실도까지 확인한 개체만 골라 매장에서 손질합니다.",
-      yieldImg: "assets/img/yield-claw.jpg",
+      yieldImg: "assets/img/yield-claw.jpg?v=13",
       yieldImgAlt: "킹크랩 집게발 통살",
       yieldCards: [
-        ["assets/img/yield-leg.jpg", "묵직한 다리마다 꽉 찬 통살"],
-        ["assets/img/tank.jpg", "매장에서 직접 확인하는 특대 개체"]
+        ["assets/img/yield-leg.jpg?v=13", "묵직한 다리마다 꽉 찬 통살"],
+        ["assets/img/tank.jpg?v=13", "매장에서 직접 확인하는 특대 개체"]
       ],
       recs: [
         ["2인", "2~2.5kg"],
@@ -266,9 +266,9 @@
           <p class="dt-num">04 · TABLE</p>
           <h5 class="dt-h">마지막 한 입까지 맛있게</h5>
           <div class="dt-three">
-            <figure class="dt-card"><img src="assets/img/fried-rice.jpg" alt="게딱지 볶음밥" loading="lazy"><p>게딱지 볶음밥 — 내장을 버리지 마세요</p></figure>
-            <figure class="dt-card"><img src="assets/img/ramen.jpg" alt="얼큰한 게 라면" loading="lazy"><p>얼큰한 게 라면 — 남은 다리로 국물</p></figure>
-            <figure class="dt-card"><img src="assets/img/leg-meat.jpg" alt="다리 살" loading="lazy"><p>가위로 세로 손질하면 통살이 쏙</p></figure>
+            <figure class="dt-card"><img src="assets/img/fried-rice.jpg?v=13" alt="게딱지 볶음밥" loading="lazy"><p>게딱지 볶음밥 — 내장을 버리지 마세요</p></figure>
+            <figure class="dt-card"><img src="assets/img/ramen.jpg?v=13" alt="얼큰한 게 라면" loading="lazy"><p>얼큰한 게 라면 — 남은 다리로 국물</p></figure>
+            <figure class="dt-card"><img src="assets/img/leg-meat.jpg?v=13" alt="다리 살" loading="lazy"><p>가위로 세로 손질하면 통살이 쏙</p></figure>
           </div>
         </section>
 
@@ -276,7 +276,7 @@
           <p class="dt-num">05 · RECEIVE &amp; KEEP</p>
           <h5 class="dt-h">받으신 뒤 이렇게 확인해 주세요</h5>
           <div class="dt-two">
-            <figure class="dt-card"><img src="assets/img/pack.jpg" alt="아이스박스 냉장 포장" loading="lazy"><p>아이스박스 냉장 포장 · 당일 손질 출고</p></figure>
+            <figure class="dt-card"><img src="assets/img/pack.jpg?v=13" alt="아이스박스 냉장 포장" loading="lazy"><p>아이스박스 냉장 포장 · 당일 손질 출고</p></figure>
             <div class="dt-compare">
               <h6>수령 · 보관 안내</h6>
               <ul>
