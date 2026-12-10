@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/css/style.css?v=14">
+<link rel="stylesheet" href="assets/css/style.css?v=15">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -125,16 +125,45 @@
 
       <figure class="hero-fig">
         <div class="hero-fig-frame">
-          <div class="hero-slider" id="heroSlider" aria-label="먹어보시게 대표 실사 슬라이드">
-            <img class="hero-slide is-active" src="assets/img/hero-slide-1.jpg?v=15" alt="얼음 위에 정갈하게 올린 박달대게 두 마리" width="1249" height="937" fetchpriority="high">
-            <img class="hero-slide" src="assets/img/hero-slide-2.jpg?v=15" alt="먹기 좋게 손질한 레드킹크랩 통살" width="1249" height="937" loading="eager">
+          <div class="hero-slider" id="heroSlider" aria-label="먹어보시게 이벤트 및 대표 실사 슬라이드">
+            <div class="hero-slide hero-event-slide is-active">
+              <img class="hero-event-bg" src="assets/img/hero-slide-1.jpg?v=15" alt="" aria-hidden="true">
+              <div class="hero-event-scrim" aria-hidden="true"></div>
+              <div class="hero-event-inner">
+                <div class="hero-event-top">
+                  <span class="hero-event-badge">오픈기념 · 연말연시 고객 감사 특별 이벤트</span>
+                  <span class="hero-event-limit">선착순 100건 한정 · 전국 택배 가능</span>
+                </div>
+                <div class="hero-event-main">
+                  <p class="hero-event-sub">좋은 품질을 저렴하게 판매합니다 · 먹어보시게 구미점</p>
+                  <div class="hero-event-offer">
+                    <strong class="hero-event-crab">대게 1+1</strong>
+                    <span class="hero-event-price">단돈 <em>9만원</em></span>
+                  </div>
+                </div>
+                <div class="hero-event-bank">
+                  <div class="hero-event-acct">
+                    <span class="bank-name">새마을금고</span>
+                    <strong class="bank-num">9003-3088-9435-1</strong>
+                    <span class="bank-holder">(먹어보시게)</span>
+                  </div>
+                  <p class="hero-event-guide">
+                    입금 후 <strong>010-2900-5551</strong>로 보내주세요:<br>
+                    입금자 성함 · 받으실 분 성함 · 연락처 · 배송 주소 · 계좌번호(입금 확인 캡처사진)
+                  </p>
+                </div>
+              </div>
+            </div>
+            <img class="hero-slide" src="assets/img/hero-slide-1.jpg?v=15" alt="얼음 위에 정갈하게 올린 박달대게 두 마리" width="1249" height="937" loading="eager">
+            <img class="hero-slide" src="assets/img/hero-slide-2.jpg?v=15" alt="먹기 좋게 손질한 레드킹크랩 통살" width="1249" height="937" loading="lazy">
             <img class="hero-slide" src="assets/img/hero-slide-3.jpg?v=15" alt="살이 꽉 찬 레드킹크랩 찜" width="1249" height="937" loading="lazy">
             <img class="hero-slide" src="assets/img/hero-slide-4.jpg?v=15" alt="구미 고아읍 먹어보시게 매장 외관" width="1536" height="1152" loading="lazy">
             <div class="hero-dots" role="tablist" aria-label="슬라이드 선택">
-              <button type="button" class="hero-dot is-active" data-slide="0" aria-label="1번 사진"></button>
-              <button type="button" class="hero-dot" data-slide="1" aria-label="2번 사진"></button>
-              <button type="button" class="hero-dot" data-slide="2" aria-label="3번 사진"></button>
-              <button type="button" class="hero-dot" data-slide="3" aria-label="4번 사진"></button>
+              <button type="button" class="hero-dot is-active" data-slide="0" aria-label="1번 이벤트 안내"></button>
+              <button type="button" class="hero-dot" data-slide="1" aria-label="2번 박달대게"></button>
+              <button type="button" class="hero-dot" data-slide="2" aria-label="3번 킹크랩 손질"></button>
+              <button type="button" class="hero-dot" data-slide="3" aria-label="4번 킹크랩 찜"></button>
+              <button type="button" class="hero-dot" data-slide="4" aria-label="5번 구미 매장"></button>
             </div>
           </div>
         </div>
